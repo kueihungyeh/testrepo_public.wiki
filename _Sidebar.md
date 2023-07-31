@@ -1,2 +1,2 @@
-Home
-Sidebar
+* Home
+* Sidebar
